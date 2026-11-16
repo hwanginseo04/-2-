@@ -1,13 +1,3 @@
----
-title: CICD Test
-emoji: 🚀
-colorFrom: blue
-colorTo: green
-sdk: gradio
-app_file: app.py
-pinned: false
----
-
-# my-hfhf-app
-
-GitHub Actions와 Hugging Face Spaces를 이용한 CI/CD 실습 프로젝트입니다.
+9월14일 과제
+학번:2355033 이름 황인서
+<img width="1268" height="372" alt="image" src="https://github.com/user-attachments/assets/9e54f5a1-1b45-41d5-866a-c7534a5ea591" />
